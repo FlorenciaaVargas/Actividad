@@ -17,7 +17,7 @@ Un modelo de regresión supervisada (como una red neuronal perceptrón multicapa
 | $A$ | Área de la sección transversal | $\text{m}^2$ | $[1.0 \times 10^{-4}, 5.0 \times 10^{-2}]$ | Valores estrictamente positivos ($A > 0$) |
 | $E$ | Módulo de elasticidad (Young) | $\text{Pa}$ | $[70 \times 10^9, 210 \times 10^9]$ | Rango plausible para metales estructurales (aluminio a acero) |
 | $P$ | Carga axial puntual en el extremo $x=L$ | $\text{N}$ | $[-50\,000, 50\,000]$ | Convención de signos declarada ($+$ tracción, $-$ compresión) |
-| $q$ | Carga axial distribuida uniforme | $\text{N/m}$ | $[-10\,000, 10\,000]$ | Unidades consistentes ($ext{N/m}$); signo declarado |
+| $q$ | Carga axial distribuida uniforme | $\text{N/m}$ | $[-10\,000, 10\,000]$ | Unidades consistentes (${N/m}$); signo declarado |
 
 ### Condiciones que se Mantienen Fijas
 * **Condiciones de borde (apoyos):** Extremo izquierdo empotrado ($u(0) = 0$) y extremo derecho libre ($x = L$), sin restricciones intermedias ni apoyos adicionales.
