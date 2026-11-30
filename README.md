@@ -1,6 +1,6 @@
 # Ficha del Problema: Predicción de Desplazamiento Axial u(L) en Barra Elástica 1D
 
-## 1. Pregunta de Ingeniería y Salida Estructural
+## 1. Pregunta y Salida Estructural
 * **Pregunta:** ¿Es posible entrenar un modelo de aprendizaje automático (regresión supervisada) capaz de predecir con precisión el desplazamiento axial máximo $u(L)$ de una barra elástica sometida a cargas axiales, a partir de sus parámetros geométricos, materiales y de carga obtenidos mediante simulaciones numéricas por elementos finitos?
 * **Salida estructural ($y$):** Desplazamiento axial en el extremo libre $u(L)$ (en metros, $\text{m}$), extraído de los resultados de la Unidad 3 (`presentacion_U3L2.pdf`).
 * **Sentido físico de la salida:** Representa la **elongación o acortamiento total** del extremo de la barra respecto a su posición indeformada a lo largo de su eje longitudinal. Físicamente integra la deformación axial acumulada ($\varepsilon$) a lo largo de la longitud $L$, reflejando el balance entre las fuerzas aplicadas (puntual o distribuida $q$) y la rigidez axial del elemento ($EA/L$). Además, depende críticamente de las condiciones de borde: una restricción mal impuesta modifica el camino de cargas y hace que el modelo numérico converja hacia una solución físicamente errónea.
