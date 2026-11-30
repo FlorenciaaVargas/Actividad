@@ -32,7 +32,7 @@ Se adopta como *baseline* la solución analítica exacta de la teoría clásica 
 
 $$\hat{u}_0(L) = \frac{P L}{E A} + \frac{q L^2}{2 E A}$$
 
-*(En el caso particular de carga únicamente puntual en el extremo, se reduce a $\hat{u}_0(L) = \frac{P L}{E A}$).* El modelo de aprendizaje automático deberá compararse contra esta regla física base utilizando métricas con unidades físicas ($\text{MAE}$ y $\text{RMSE}$ en $\text{m}$).
+*(En el caso particular de carga únicamente puntual en el extremo, se reduce a $\{u}_0(L) = \frac{P L}{E A}$).* El modelo de aprendizaje automático deberá compararse contra esta regla física base utilizando métricas con unidades físicas ($\text{MAE}$ y $\text{RMSE}$ en $\text{m}$).
 
 ### Verificaciones de Credibilidad del Dato de Origen
 1. **Verificación de equilibrio estático global:** En cada simulación extraída del solver, la suma de las reacciones en el apoyo empotrado debe equilibrar exactamente la carga externa total aplicada ($R_0 + P + qL = 0$, dentro de la tolerancia numérica del solver), descartando casos con errores de signo o condiciones de borde mal aplicadas.
